@@ -6,7 +6,7 @@
 
 ![index](https://raw.githubusercontent.com/pjulvez/jocComecocos/a7bbe88def2a9449e3a6b07b5cbe3fb7eb509d4a/Selecci%C3%B3n_110.png)
 
-- Aquesta es la pàgina del joc. Disposem de 4 menus,el mapa del pacman i els marcadors(inclouen la teva puntuació,el temps restant que queda,les vides i el teu nom).
+- Aquesta es la pàgina del joc. Disposem de 4 menus,el mapa del pacman(amb el pacman i el menjar(el raim val 1 punt i el menjar groc val 10 punts i te suma una  vida)) i els marcadors(inclouen la teva puntuació,el temps restant que queda,les vides i el teu nom).
 
 ![menus](https://raw.githubusercontent.com/pjulvez/jocComecocos/a7bbe88def2a9449e3a6b07b5cbe3fb7eb509d4a/Selecci%C3%B3n_114.png)
 
